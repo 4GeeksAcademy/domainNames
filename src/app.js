@@ -5,7 +5,31 @@ import "./style.css";
 import "./assets/img/rigo-baby.jpg";
 import "./assets/img/4geeks.ico";
 
-window.onload = function() {
+window.onload = function () {
   //write your code here
   console.log("Hello Rigo from the console!");
 };
+
+let pronoun = ['the', 'our'];
+let adj = ['great', 'big'];
+let noun = ['jogger', 'racoon', 'capcom', 'puedes', 'casio', 'hornet'];
+const domains = ['com', 'es', 'dev', 'io', 'net']
+
+for (let p of pronoun) {
+  for (let a of adj) {
+    for (let n of noun) {
+      for (let d of domains) {
+          console.log(p + a + n + "." + d);
+        
+      }
+    }
+  }
+}
+
+
+// idea de irene
+// if (n.slice(-d.length) === d) {
+//           let extension = n.slice(0, n.length - d.length);
+//           console.log(p + a + extension + "." + d);
+//         } else {
+//           console.log(p + a + n + "." + d)
